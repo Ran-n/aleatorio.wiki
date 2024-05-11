@@ -1,1 +1,1 @@
-Welcome to the aleatorio wiki!
+Aleatorio is a compound of files with outputs from dices and coins by manually using them and anotatin

@@ -1,0 +1,1 @@
+Aleatorio is a compound of files filled with outputs from dices and coins. These outputs are from real world observations of the listed elements on this wiki.
